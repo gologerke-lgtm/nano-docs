@@ -1,0 +1,15 @@
+{
+  "name": "nano-docs",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js Static Markdown Documentation Site Generator & Live Preview Server",
+  "main": "src/compiler.js",
+  "bin": {
+    "nano-docs": "src/cli.js"
+  },
+  "scripts": {
+    "build": "node src/cli.js build",
+    "start": "node src/cli.js serve",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
